@@ -1,0 +1,264 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.container{
+    width: 1250px;
+    margin: 0 auto;
+}
+/* ----------------------------------------------- */
+.header{
+    margin: 20px auto;
+}
+.head-top{
+    display: flex;
+    justify-content: space-between;
+}
+.logo{
+    margin-left: 40%;
+    width: 184px;
+    height: 27px;
+}
+.item{
+    display: flex;
+    gap: 15px;
+}
+.item img{
+    width: 25px;
+    height: 25px;
+
+}
+
+.head-bottom{
+    width: 1000px;
+    margin: 30px auto;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+}
+.head-bottom a{
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: 300;
+    color: black;
+}
+.head-bottom a:hover{
+    box-shadow: 0 8px 16px #D2B574;
+    transform: scale(1.1);
+    transition: all 0.5s;
+    color: #D2B574;
+}
+/* ---------------------------------------------- */
+.baner img{
+    width: 100%;
+}
+.box{
+    position: absolute;
+    top: 80%;
+    left: 45%;
+    transform: translate(-50% -50%);
+    color: #fff;
+    text-align: center;
+}
+
+.box h1{
+    position: absolute;
+    width: 700px;
+    top: -500%;
+    left: -150%;
+
+}
+.g1{
+    width: 700px;
+}
+.box button{
+    width: 180px;
+    height: 30px;
+    border: none;
+    background-color: black;
+    color: white;
+    font-size: 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 300;
+}
+.box button:hover{
+    box-shadow: 0 8px 15px #ff0000;
+}
+
+
+.con2 h2{
+    font-size: 48px;
+    font-weight: 300;
+    font-family: Baskerville;
+    color: #D2B574;
+}
+.products{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.csrt{
+    text-align: center;
+    width: 250px;
+    height: auto;
+}
+.csrt img{
+    width: 100%;
+    height: 50%;
+}
+.name{
+    font-size: 24px;
+    font-weight: 300;
+    font-family: Baskerville;
+    color: #D2B574;
+}
+.csrt button{
+    width: 143px;
+    height: 30px;
+    background-color: #D2B574;
+    font-size: 16px;
+    color: white;
+    bottom: none;
+}
+.csrt button:hover{
+    background-color: black;
+    transition: all 1s;
+}
+.csrt:hover{
+    box-shadow: 0 24px 48px #D2B574;
+    transition: all 2s;
+}
+
+.projects{
+    gap: 60px;
+    position: absolute;
+    top: 1070px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.carts{
+    text-align: center;
+    width: 200px;
+    height: auto;
+}
+.carts img{
+    gap: 30px;
+    width: 100%;
+    height: 50%;
+}
+.carts:hover{
+    box-shadow: 0 8px 16px #D2B574;
+    transition: all 2s;
+}
+.name{
+    gap: 30px;
+    font-size: 24px;
+    font-weight: 300;
+    font-family: Baskerville;
+    color: #D2B574;
+}
+
+.pop{
+    gap: 60px;
+    position: absolute;
+    top: 1380px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.tot{
+    text-align: center;
+    width: 200px;
+    height: auto;
+}
+.tot:hover{
+    box-shadow: 0 8px 16px #D2B574;
+    transition: all 2s;
+}
+.tot img{
+    gap: 30px;
+    width: 100%;
+    height: 50%;
+}
+.name{
+    gap: 30px;
+    font-size: 24px;
+    font-weight: 300;
+    font-family: Baskerville;
+    color: #D2B574;
+}
+
+.pohui{
+    position: absolute;
+    top: 1080px;
+    left: 685px;
+    width: 35px;
+    height: 35px;
+}
+/* --------------------------------------------------- */
+
+.icon{
+    position: relative;
+}
+.modal{
+    position: absolute;
+    top: 30px;
+    right: 0;
+    width: 300px;
+    height: 350px;
+    background-color: white;
+    z-index: 2;
+    padding: 10px;
+    box-shadow: 0 2px 4px;
+    display: none;
+    flex-direction: column;
+}
+
+.modal-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.modal-top img{
+    width: 30px;
+    height: 30px;
+}
+.modal-main{
+    margin: 10px 0;
+}
+
+.mcart{
+    padding: 1px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px;
+    height: 100px;
+}
+.mcart img{
+    width: 110px;
+    height: auto;
+}
+.count{
+    position: absolute;
+    top: -10;
+    right: -10;
+    background-color: red;
+    color: white;
+    padding: 2px 5px;
+    border-radius: 100%;
+}
+.modal-buttom{
+    margin: auto;
+}
+
+.modal-buttom button{
+    width: 100%;
+    background-color: #D2B574;
+    color: white;
+    font-size: 22px;
+    margin-top: auto;
+}
